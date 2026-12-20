@@ -111,7 +111,7 @@ export const sponsors = [
     img: "/assets/logos/sponsors/alfasolid.png",
     url: "https://alfasolid.gr/",
     tier: "",
-    scale: 3,
+    scale: 2,
   },
     {
     title: "Altium",
