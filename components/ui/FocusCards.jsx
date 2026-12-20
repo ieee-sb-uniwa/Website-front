@@ -21,13 +21,14 @@ export const CardLogo = React.memo(({
       href={card.url || "#"} 
       target={openInNewTab ? "_blank" : undefined} 
       rel={openInNewTab ? "noopener noreferrer" : undefined}
+      className="w-full flex justify-center items-center"
     >
       <div
         onMouseEnter={() => setHovered(index)}
         onMouseLeave={() => setHovered(null)}
         className={cn(
-          "relative flex flex-col items-center justify-center px-2 py-4 transition-[opacity,transform] duration-300 ease-out",
-          "h-20 md:h-28 lg:h-40 shrink-0 basis-1/2 md:basis-1/4",
+          "relative flex flex-col items-center justify-center px-4 py-4 transition-[opacity,transform] duration-300 ease-out w-full max-w-[220px]",
+          "h-20 md:h-28 lg:h-36",
           "hover:scale-110 focus:scale-110 active:translate-y-0 hover:-translate-y-2 focus:-translate-y-2",
           hovered !== null && hovered !== index && "opacity-50 scale-95"
         )}
@@ -39,7 +40,7 @@ export const CardLogo = React.memo(({
             alt={card.title || "Card image"}
             width={card.imgWidth || 100}
             height={card.imgHeight || 100}
-            className="object-contain max-h-full"
+            className="object-contain max-h-full max-w-full"
             style={{ transform: `scale(${card.scale || 1})` }}
           />
         </div>
@@ -61,11 +62,16 @@ export const CardLogo = React.memo(({
 
 CardLogo.displayName = "CardLogo";
 
-export function FocusCards({ cards, showTitles = true, openInNewTabs }) {
+export function FocusCards({ cards, showTitles = true, openInNewTabs, className }) {
   const [hovered, setHovered] = useState(null);
 
   return (
-    <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-28 gap-x-20 max-w-7xl mx-auto md:px-4 w-full">
+    <div
+      className={cn(
+        "grid grid-cols-[repeat(auto-fit,minmax(160px,1fr))] sm:grid-cols-[repeat(auto-fit,minmax(200px,1fr))] md:grid-cols-[repeat(auto-fit,minmax(220px,1fr))] justify-items-center items-center gap-x-8 gap-y-12 sm:gap-x-12 sm:gap-y-16 max-w-7xl mx-auto w-full",
+        className
+      )}
+    >
       {cards.map((card, index) => (
         <CardLogo
           key={card.title || index}
@@ -73,7 +79,7 @@ export function FocusCards({ cards, showTitles = true, openInNewTabs }) {
           index={index}
           hovered={hovered}
           setHovered={setHovered}
-          showTitle={showTitles}          
+          showTitles={showTitles}          
           openInNewTab={openInNewTabs}
         />
       ))}
