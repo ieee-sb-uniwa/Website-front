@@ -63,7 +63,8 @@ function SponsorLogoItem({ card, itemKey, hoveredKey, setHoveredKey, showTier })
       {showTier && tier && (
         <span
           className={cn(
-            "absolute -top-3 left-1/2 -translate-x-1/2 px-3 py-0.5 rounded-full",
+            "absolute -top-3 left-1/2 -translate-x-1/2 inline-flex items-center justify-center",
+            "pl-[calc(0.75rem+0.2em)] pr-3 pt-[5px] pb-[3px] rounded-full leading-none",
             "bg-s1 border text-[11px] font-bold uppercase tracking-[0.2em] whitespace-nowrap",
             style?.text || "text-p4",
             style?.badgeBorder || "border-p2/50"
