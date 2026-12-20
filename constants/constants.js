@@ -2,78 +2,146 @@ import Hyperlink from "@components/ui/Hyperlink";
 const imagesUrl = process.env.NEXT_PUBLIC_IMAGES_STORAGE_URL;
 
 export const sponsors = [
-  // Top
-  {
+  //Diamond 
+    {
+    title: "Kalamarakis - KSA",
+    img: "/assets/logos/sponsors/ksa.png",
+    url: "https://ksa.gr/",
+    tier: "diamond",
+    scale: 1.9,
+  },
+
+  // Platinum 
+    {
+    title: "SPACE HELLAS",
+    img: "/assets/logos/sponsors/space-hellas.png",
+    url: "https://www.space.gr/",
+    tier: "platinum",
+    scale: 1.6,
+  },
+
+  // Gold 
+    {
+    title: "Pressious Arvanitidis",
+    img: "/assets/logos/sponsors/pressious-arvanitidis.svg",
+    url: "https://pressious.com/",
+    tier: "gold",
+    scale: 2.3,
+  },
+
+  // Silver 
+    {
+    title: "Mathisys Technologies Hellas",
+    img: "/assets/logos/sponsors/mathisys.png",
+    url: "https://www.mathisys-hellas.com",
+    tier: "silver",
+    scale: 2,
+  },
+
+  // Bronze 
+    {
     title: "B&T Composites",
-    img: "/assets/logos/sponsors/BT2.svg",
-    url: "https://www.bt-composites.gr/",
-    imgWidth: "",
-    imgHeight: "",
-    scale: 1.3,
+    img: "/assets/logos/sponsors/bt-composites-white.png",
+    url: "https://www.btcomposites.gr/",
+    tier: "bronze",
+    scale: 2,
   },
 
-  // Platinum
-  {
-    title: "ALFASOLID Works",
-    img: "/assets/logos/sponsors/alfasolid.png",
-    url: "https://alfasolid.gr/",
-    imgWidth: "",
-    imgHeight: "",
-    scale: 3,
-  },
-
-  // Gold
-  {
-    title: "Altium",
-    img: "/assets/logos/sponsors/altium-white.png",
-    url: "https://www.altium.com/",
-    imgWidth: "",
-    imgHeight: "",
-    scale: 1.1,
-  },
-
-  // Bronze
-  {
+  // Supporters 
+    {
     title: "Aytokollita",
     img: "/assets/logos/sponsors/aytokollita.png",
     url: "https://www.aytokollita.gr/",
-    imgWidth: "",
-    imgHeight: "",
+    tier: "",
     scale: 1.1,
+  },
+    {
+    title: "mysfragida",
+    img: "/assets/logos/sponsors/mysfragida.avif",
+    url: "https://mysfragida.gr/",
+    tier: "",
+    scale: 1.8,
   },
   {
     title: "Σχήμα.gr",
     img: "/assets/logos/sponsors/sxhma.png",
-    url: "https://sxhma.gr/",
-    imgWidth: "",
-    imgHeight: "",
+    url: "https://www.facebook.com/www.sxhma.gr/?locale=el_GR",
+    tier: "",
     scale: 1.6,
   },
-  {
-    title: "mysfragida",
-    img: "/assets/logos/sponsors/mysfragida.avif",
-    url: "https://mysfragida.gr/",
-    imgWidth: "",
-    imgHeight: "",
+    {
+    title: "Kyvaki",
+    img: "/assets/logos/sponsors/kyvaki.png",
+    url: "https://kyvaki.gr/",
+    tier: "",
+    scale: 1.3,
+  },
+    {
+    title: "Goodys",
+    img: "/assets/logos/sponsors/goodys.svg",
+    url: "https://www.goodys.com/",
+    tier: "",
+    scale: 1.5,
+  },
+    {
+    title: "BROD Bakery",
+    img: "/assets/logos/sponsors/brod.jpg",
+    url: "https://www.facebook.com/p/Brod-Fine-Bakery-61567498772394/",
+    tier: "",
+    scale: 1.4,
+  },
+    {
+    title: "Coffeeway",
+    img: "/assets/logos/sponsors/coffeeway.png",
+    url: "https://www.coffeeway.com/",
+    tier: "",
+    scale: 1.6,
+  },
+    {
+    title: "Σκλαβενίτης",
+    img: "/assets/logos/sponsors/sklavenitis.svg",
+    url: "https://sklavenitis.gr/",
+    tier: "",
     scale: 1.8,
   },
 
-  // Unknown - Bronze?
-  {
-    title: "Mathisys Technologies Hellas",
-    img: "/assets/logos/sponsors/MATHISYS_2024.png",
-    url: "https://www.mathisys-hellas.com",
-    imgWidth: 5069,
-    imgHeight: 1358,
-    scale: 1,
+  // Software & Tools Partners 
+    {
+    title: "ALFASOLID Works",
+    img: "/assets/logos/sponsors/alfasolid.png",
+    url: "https://alfasolid.gr/",
+    tier: "",
+    scale: 2,
   },
-  {
-    title: "Αγροκτήματα Κιθαιρώνα",
-    img: "/assets/logos/sponsors/kitheronfarms.png",
-    url: "https://www.kitheronfarms.gr",
-    imgWidth: 230,
-    imgHeight: 130,
-    scale: 1,
+    {
+    title: "Altium",
+    img: "/assets/logos/sponsors/altium-white.png",
+    url: "https://www.altium.com/",
+    tier: "",
+    scale: 1.1,
+  },
+    {
+    title: "Ansys part of Synopsys",
+    img: "/assets/logos/sponsors/ansys.png",
+    url: "https://www.ansys.com/",
+    tier: "",
+    scale: 1.3,
+  },
+
+  // Educational Institutions
+    {
+    title: "Πανεπιστήμιο Δυτικής Αττικής",
+    img: "/assets/logos/sponsors/pada.png",
+    url: "https://www.uniwa.gr/",
+    tier: "",
+    scale: 1.5,
+  },
+      {
+    title: "Consert Lab",
+    img: "/assets/logos/sponsors/consert.png",
+    url: "https://consert.uniwa.gr/",
+    tier: "",
+    scale: 1.3,
   },
 ];
 
