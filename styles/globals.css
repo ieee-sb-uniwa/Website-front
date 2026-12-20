@@ -678,6 +678,7 @@
   /*  END of Footer*/
 }
 
+/* START of Sponsors (Carousel)*/
 @keyframes marquee-left {
   0% {
     transform: translateX(0%);
@@ -703,4 +704,4 @@
 .animate-marquee-right {
   animation: marquee-right var(--marquee-duration, 30s) linear infinite;
 }
-
+/* END of Sponsors */
